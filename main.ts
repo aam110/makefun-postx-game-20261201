@@ -3,6 +3,8 @@
 // X post carrying this entry's video — from the repository root to the
 // grader's output directory. That is all it does: the post itself is the
 // entry, and the house reads the post's views and interactions from X.
+// The video itself shows the prompt, the agent working, the game running,
+// and the make.fun referral card at the end.
 //
 // The repository is mounted read-only at /bot when the grader runs
 // `node /bot/main.ts` from CWD /, so every path here is resolved from this
